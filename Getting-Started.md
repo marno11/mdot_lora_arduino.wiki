@@ -14,6 +14,9 @@
   - Now you can use `join()`, `sendPairs()`, etc.
 - Or, begin using an example.
 
+### begin( )
+This method beings serial communication with the mDot, and sets some default settings in it.
+
 ### join( )
 This method sends a join request to the LoRa server.
 
