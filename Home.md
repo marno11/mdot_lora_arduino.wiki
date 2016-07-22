@@ -8,7 +8,7 @@
 
 **LoRaWAN** is a media access control (MAC) layer protocol designed for large-scale public networks with a single operator. It is built using Semtech's LoRa modulation scheme.
 
-LoRaWAN network architecture is typically laid out in a star-of-stars topology in which **gateways** is a transparent bridge relaying messages between **end-devices** (**nodes**) and a central network **server** in the back-end. Multitech mDot's are one such end node, and Altoview maintains LoRaWAN gateways and back-end servers.
+LoRaWAN network architecture is typically laid out in a star-of-stars topology in which **gateways** are a transparent bridge relaying messages between **end-devices** (**nodes**) and a central network **server** in the back-end. Multitech mDot's are one such end node, and Altoview maintains LoRaWAN gateways and back-end servers.
 
 End nodes must issue join requests to start a session with LoRaWAN gateways.
 Back and servers must have end nodes be registered to parse the data.
