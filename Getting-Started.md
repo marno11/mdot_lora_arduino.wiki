@@ -1,6 +1,6 @@
 ## Pre-requisites
 - Make sure the mDot serial port is configured to match the baud rate specified in `begin(<baud-rate>)` methods.
-  1. `AT+IPR 38400` to change the BR to 38400 in this example.
+  1. `AT+IPR 38400` to change the baud rate to 38400 in this example.
   2. `AT&W` to save the changes.
 - This library only supports Arduino boards with an AVR or SAM processors.
 
@@ -24,7 +24,7 @@ This method sends a join request to the LoRa server.
 This method accepts a comma separated key-value pair in the form of a `String` or `array of chars`.
 
 example:
-`Temp1:26.00,Temp2:22.70,RH%:59,Moral%:100`
+`Temp1:26.00,Temp2:22.70,RH%:59`
 
 ## Loop Count
 The simplest use of LoRaAT is as follows:
